@@ -1,6 +1,6 @@
 # CrossNow Website MCP Server
 
-Remote MCP server for [CrossNow / 踏雪科技](https://www.crossnow.cn) — 踏雪科技 CrossNow 是 base 中国的生命科学云服务与智能化服务供应商，在医药企业的商业运营、医学服务、智能化服务方面都有系列解决方案。A China-based life-science cloud services and intelligent-services provider, with a series of solutions across pharmaceutical commercial operations, medical services, and intelligent services.
+Remote MCP server for [CrossNow / 踏雪科技](https://www.crossnow.cn) — 踏雪科技 CrossNow 是一家 base 中国的生命科学云服务与智能化服务供应商，在医药企业的商业运营、医学服务、智能化服务方面都有系列解决方案。A China-based life-science cloud services and intelligent-services provider, with a series of solutions across pharmaceutical commercial operations, medical services, and intelligent services.
 
 远程端点 / Remote endpoint: `https://www.crossnow.cn/mcp/` (Streamable HTTP)
 
