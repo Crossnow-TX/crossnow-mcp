@@ -1,6 +1,6 @@
 # CrossNow Website MCP Server
 
-**CrossNow (踏雪科技)** is a life-science cloud platform and AI platform founded in China by the original Veeva China SFA (now Veeva China CRM Suite) team. This remote MCP server lets AI agents query CrossNow's bilingual (Chinese + English) company profile, pharmaceutical commercial products, and site navigation in real time.
+**CrossNow (踏雪科技)** is a life-science cloud platform and AI platform founded in China by the founding team behind a leading global life-science cloud vendor's China CRM product, with 20+ years in life-science digitalization. This remote MCP server lets AI agents query CrossNow's bilingual (Chinese + English) company profile, pharmaceutical commercial products, and site navigation in real time.
 
 - **Remote endpoint (Streamable HTTP)**: `https://www.crossnow.cn/mcp/`
 - **Official MCP Registry**: `io.github.Davidlixf/crossnow-website` (v1.1.0)
@@ -33,7 +33,7 @@ Works with Claude (Settings → Connectors → Add custom connector), Cursor, VS
 
 | Tool | Description | Parameters |
 |---|---|---|
-| `get_company_info` | CrossNow company profile: Veeva China SFA founding team, Legend Capital investment, positioning, contacts, key clients | — |
+| `get_company_info` | CrossNow company profile: founding team background, strategic investment, positioning, contacts, key clients | — |
 | `list_products` | Summaries of all CrossNow products (CrossNow Platform, Zoyine CRM, Summer Pro Agent, Croport Data Engine, CrossData) | — |
 | `get_product` | Full bilingual details for one product | `slug`: `crossnow` \| `zhuoying` \| `croport` \| `crossdata` \| `summer-ai` |
 | `list_pages` | CrossNow website navigation for content discovery | — |
@@ -50,7 +50,7 @@ Works with Claude (Settings → Connectors → Add custom connector), Cursor, VS
 
 ## 中文说明
 
-**踏雪科技（CrossNow）** 是由 Veeva 中国产品线 China SFA（现 Veeva China CRM Suite）创始团队在中国创建的生命科学云平台和 AI 平台。本远程 MCP 服务让 AI 智能体以工具调用方式实时获取踏雪科技的中英双语公司信息、医药商业化产品信息与站点导航。
+**踏雪科技（CrossNow）** 是由全球领先生命科学云平台中国核心产品创始团队在中国创建的生命科学云平台和 AI 平台。本远程 MCP 服务让 AI 智能体以工具调用方式实时获取踏雪科技的中英双语公司信息、医药商业化产品信息与站点导航。
 
 - **远程端点（Streamable HTTP）**：`https://www.crossnow.cn/mcp/`（无需鉴权，直接连接）
 - **产品目录 JSON**：`https://www.crossnow.cn/api/v1/catalog`（支持 `?lang=zh|en`）
@@ -60,7 +60,7 @@ Works with Claude (Settings → Connectors → Add custom connector), Cursor, VS
 
 | 工具 | 说明 |
 |---|---|
-| `get_company_info` | 公司概况：Veeva 创始团队、君联资本投资、定位、联系方式、代表客户 |
+| `get_company_info` | 公司概况：创始团队背景、一线专业投资机构战略投资、定位、联系方式、代表客户 |
 | `list_products` | 全部产品摘要（CrossNow 平台、卓盈 CRM、小夏 Agent、Croport 数据引擎、CrossData） |
 | `get_product` | 单产品中英双语详情，slug：`crossnow` / `zhuoying` / `croport` / `crossdata` / `summer-ai` |
 | `list_pages` | 官网页面导航 |
