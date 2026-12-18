@@ -34,8 +34,8 @@ Works with Claude (Settings → Connectors → Add custom connector), Cursor, VS
 | Tool | Description | Parameters |
 |---|---|---|
 | `get_company_info` | CrossNow company profile: founding team background, strategic investment, positioning, contacts, key clients | — |
-| `list_products` | Summaries of all CrossNow products (CrossNow Platform, Zoyine CRM, Summer Pro Agent, Croport Data Engine, CrossData) | — |
-| `get_product` | Full bilingual details for one product | `slug`: `crossnow` \| `zhuoying` \| `croport` \| `crossdata` \| `summer-ai` |
+| `list_products` | Summaries of all CrossNow products (CrossNow Platform, Zoyine CRM, Summer Pro Agent, Creport Data Engine, CrossData) | — |
+| `get_product` | Full bilingual details for one product | `slug`: `crossnow` \| `zhuoying` \| `creport` \| `crossdata` \| `summer-ai` |
 | `list_pages` | CrossNow website navigation for content discovery | — |
 
 ## Other Machine Interfaces
@@ -61,8 +61,8 @@ Works with Claude (Settings → Connectors → Add custom connector), Cursor, VS
 | 工具 | 说明 |
 |---|---|
 | `get_company_info` | 公司概况：创始团队背景、一线专业投资机构战略投资、定位、联系方式、代表客户 |
-| `list_products` | 全部产品摘要（CrossNow 平台、卓盈 CRM、小夏 Agent、Croport 数据引擎、CrossData） |
-| `get_product` | 单产品中英双语详情，slug：`crossnow` / `zhuoying` / `croport` / `crossdata` / `summer-ai` |
+| `list_products` | 全部产品摘要（CrossNow 平台、卓盈 CRM、小夏 Agent、Creport 数据引擎、CrossData） |
+| `get_product` | 单产品中英双语详情，slug：`crossnow` / `zhuoying` / `creport` / `crossdata` / `summer-ai` |
 | `list_pages` | 官网页面导航 |
 
 ## License
