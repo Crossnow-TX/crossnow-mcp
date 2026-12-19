@@ -33,10 +33,12 @@ Works with Claude (Settings → Connectors → Add custom connector), Cursor, VS
 
 | Tool | Description | Parameters |
 |---|---|---|
-| `get_company_info` | CrossNow company profile: founding team background, strategic investment, positioning, contacts, key clients | — |
-| `list_products` | Summaries of all CrossNow products (CrossNow Platform, Zoyine CRM, Summer Pro Agent, Creport Data Engine, CrossData) | — |
-| `get_product` | Full bilingual details for one product | `slug`: `crossnow` \| `zhuoying` \| `creport` \| `crossdata` \| `summer-ai` |
-| `list_pages` | CrossNow website navigation for content discovery | — |
+| `get_company_info` | 踏雪科技公司概况（中英双语）：定位、口号、联系方式、代表客户。 / Company profile of CrossNow (bilingual): posit | — |
+| `list_products` | 列出踏雪科技全部产品的摘要（中英双语）。 / List all CrossNow products with bilingual summaries. | — |
+| `get_product` | 按 slug 获取单个产品完整信息（中英双语）。slug: crossnow / zhuoying / creport / crossdata / summer | — |
+| `list_pages` | 官网页面导航（路径 + 简介），用于发现更多内容。 / Website page navigation (path + description) for con | — |
+| `list_insights` | 检索「踏雪科技观察」已发布文章列表（按发布时间倒序，不含正文）。可选参数：q 关键词（匹配标题/摘要/正文/ID）、tag 标签、limit 返回条数（默认 2 | — |
+| `get_insight` | 按 slug 获取「踏雪科技观察」单篇文章完整内容（Markdown 正文 + 元数据 + 原文链接 + 署名转载许可）。 / Get full Markdow | — |
 
 ## Other Machine Interfaces
 
